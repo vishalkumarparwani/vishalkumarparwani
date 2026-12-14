@@ -6,7 +6,7 @@
 
 ### Vishal Kumar
 
-**Software Engineer · AI Engineer · Builder from scratch**
+**Software Engineer · FULL STACK AI Engineer · Builder from scratch**
 
 I build backend systems and APIs that bring large language models into real applications, from authentication and data modeling to LLM features on top of REST architecture.
 
@@ -85,9 +85,6 @@ Data Structures and Algorithms · Object Oriented Programming · Computer Organi
 
 A Python proxy that makes LLM API calls more reliable.
 
-- FEATURE 1, for example retries
-- FEATURE 2, for example provider fallbacks
-- FEATURE 3, for example rate limiting
 
 ### [Sentinel](https://github.com/vishalkumarparwani/Sentinel)
 
